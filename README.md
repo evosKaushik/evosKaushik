@@ -1,42 +1,47 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=🚀Kaushik%20|%20Full%20Stack%20Developer&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Kaushik%20|%20Software%20Engineer&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-## 💻 Passionate Full Stack MERN Developer who loves building modern web applications, experimenting with new technologies, and solving real-world problems through code.
-- 🌐 Full Stack Web Development
-- ⚡ Real-time Applications
-- 🎨 UI/UX Focused Development
-- 🧠 Always learning new technologies
----
+## Software Engineer focused on building reliable, efficient, and maintainable software systems
+I approach software development beyond writing code — focusing on system architecture, engineering fundamentals, performance optimization, and making informed technical decisions.
 
-# 💻 Tech Stack
-## 🎨 Frontend Development
+- System Architecture & Software Design
+- Backend Engineering & Database Design
+- Performance Optimization & Resource Efficiency
+- Scalable and Maintainable Applications
+- Engineering Trade-offs & Cost Optimization
+
+
+# 💻 Technical Expertise
+## 🎨 Frontend Engineering
 
 ![HTML5](https://skillicons.dev/icons?i=html)
 ![CSS3](https://skillicons.dev/icons?i=css)
+![tailwind](https://skillicons.dev/icons?i=tailwind)
 ![JavaScript](https://skillicons.dev/icons?i=javascript)
 ![TypeScript](https://skillicons.dev/icons?i=typescript)
+![redux](https://skillicons.dev/icons?i=redux)
 ![React](https://skillicons.dev/icons?i=react)
 ![NextJS](https://skillicons.dev/icons?i=nextjs)
-![redux](https://skillicons.dev/icons?i=redux)
-![tailwind](https://skillicons.dev/icons?i=tailwind)
 
 ---
-## ⚙️ Backend Development
+## ⚙️ Backend & Database Engineering
 
 ![nodejs](https://skillicons.dev/icons?i=nodejs)
 ![express](https://skillicons.dev/icons?i=express)
 ![mongodb](https://skillicons.dev/icons?i=mongodb)
+![mongodb](https://skillicons.dev/icons?i=postgres)
 ![redis](https://skillicons.dev/icons?i=redis)
 
 ---
 
-## ☁️ DevOps & Deployment
+## ☁️ Infrastructure & DevOps
 
-![aws](https://skillicons.dev/icons?i=aws)
+![aws](https://skillicons.dev/icons?i=aws) 
 ![git](https://skillicons.dev/icons?i=git)
 ![github](https://skillicons.dev/icons?i=github)
 ![vercel](https://skillicons.dev/icons?i=vercel)
 ![netlify](https://skillicons.dev/icons?i=netlify)
 
+### AWS:- (EC2, S3, Lambda, CloudFront, CloudWatch, API Gateway)
 ---
 
 ## 🛠 Development Tools
@@ -48,11 +53,6 @@
 ![vscode](https://skillicons.dev/icons?i=vscode)
 ![linux](https://skillicons.dev/icons?i=linux)
 ![vite](https://skillicons.dev/icons?i=vite)
-
-Design Tools
-
-![photoshop](https://skillicons.dev/icons?i=ps)
-![figma](https://skillicons.dev/icons?i=figma)
 
 ---
 
@@ -69,14 +69,6 @@ Skills Covered
 - Adobe Photoshop
 - Computer Fundamentals
 - Internet Applications
-
----
-
-## ⌨️ Typing Skills
-
-Typing Speed: **40 WPM**
-
-Fast and efficient workflow for coding and documentation.
 
 ---
 
